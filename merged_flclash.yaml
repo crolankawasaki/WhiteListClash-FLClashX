@@ -1,6 +1,6 @@
 # FLClashX Subscription
-# Updated: 2026-12-20 10:39:16
-# Servers: 29 (Reality: 16, TLS: 13)
+# Updated: 2026-12-20 15:59:39
+# Servers: 37 (Reality: 25, TLS: 12)
 
 mixed-port: 7890
 port: 7890
@@ -23,42 +23,9 @@ dns:
     - https://dns.cloudflare.com/dns-query
 
 proxies:
-  - name: "🇷🇺 Russia - .𖥔 ."
-    type: vless
-    server: 87.228.33.73
-    port: 443
-    uuid: 0c1b8195-4d52-45b5-88a7-542b6ad07c0b
-    network: ws
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: sel-edge.burn.best
-    client-fingerprint: android
-    ws-opts:
-      path: "%2Fclient%2Fevents%2Feaa64d6c24f0%2F"
-      headers:
-        Host: "sel-edge.burn.best"
-
-  - name: "🇷🇺 Russia - .𖥔 . #2"
-    type: vless
-    server: 176.108.243.97
-    port: 9881
-    uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-    network: grpc
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: dl.google.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
-      short-id: "aabb"
-    grpc-opts:
-      grpc-service-name: "grpc-tunnel"
-
   - name: "🇷🇺 Russia - Bulgaria"
     type: vless
-    server: 185.86.145.118
+    server: slimelk.com
     port: 443
     uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
     network: xhttp
@@ -70,7 +37,7 @@ proxies:
 
   - name: "🇷🇺 Russia - Bulgaria #2"
     type: vless
-    server: slimelk.com
+    server: 185.86.145.118
     port: 443
     uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
     network: xhttp
@@ -79,6 +46,34 @@ proxies:
     tls: true
     servername: dearsail.com
     client-fingerprint: firefox
+
+  - name: "🇷🇺 Russia - Czechia"
+    type: vless
+    server: 189.74.118.14
+    port: 443
+    uuid: 7dc04a39-b907-43bd-b227-9c7de6a36407
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: api.visteno.site
+    client-fingerprint: android
+    grpc-opts:
+      grpc-service-name: "r7Kp4mN9tQ2v"
+
+  - name: "🇷🇺 Russia - Czechia #2"
+    type: vless
+    server: 189.74.118.14
+    port: 443
+    uuid: 8c5dd536-dd90-40df-9d21-7011a2d5f041
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: api.visteno.site
+    client-fingerprint: chrome
+    grpc-opts:
+      grpc-service-name: "r7Kp4mN9tQ2v"
 
   - name: "🇷🇺 Russia - Germany"
     type: vless
@@ -90,59 +85,234 @@ proxies:
     skip-cert-verify: true
     tls: true
     servername: wh.ducksapi.com
-    client-fingerprint: chrome
+    client-fingerprint: ios
 
   - name: "🇷🇺 Russia - Germany #2"
     type: vless
-    server: 186.246.48.85
+    server: 189.74.106.57
     port: 443
-    uuid: ec943a67-ecae-4408-bb50-e7cfafb9a7c0
-    network: ws
+    uuid: 7dc04a39-b907-43bd-b227-9c7de6a36407
+    network: tcp
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: ru-pve-1.eurocast.work
+    servername: api.kieselgarten.top
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+
+  - name: "🇷🇺 Russia - Germany #3"
+    type: vless
+    server: 189.74.106.151
+    port: 443
+    uuid: 8c5dd536-dd90-40df-9d21-7011a2d5f041
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: api.kieselgarten.top
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+
+  - name: "🇷🇺 Russia - Germany #4"
+    type: vless
+    server: 189.74.106.57
+    port: 443
+    uuid: 8c5dd536-dd90-40df-9d21-7011a2d5f041
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: api.kieselgarten.top
+    flow: xtls-rprx-vision
+    client-fingerprint: android
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+
+  - name: "🇷🇺 Russia - Germany #5"
+    type: vless
+    server: 185.229.9.238
+    port: 49000
+    uuid: aae9008c-fb9d-4c1a-8985-5137858c3a83
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: delpress.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: android
+    reality-opts:
+      public-key: "RTGhqzswF8dM7bcApvmM3CvwgNWCU6RVLsImQ80iCzE"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+
+  - name: "🇷🇺 Russia - Ireland"
+    type: vless
+    server: 185.229.9.238
+    port: 49006
+    uuid: aae9008c-fb9d-4c1a-8985-5137858c3a83
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: delpress.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: android
+    reality-opts:
+      public-key: "tD3dhZINjMyxfhYsgxIUw8WfiAxO-ue2Kn0fPXNjVy0"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
+
+  - name: "🇷🇺 Russia - Norway"
+    type: vless
+    server: 176.108.243.97
+    port: 9881
+    uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: dl.google.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+
+  - name: "🇷🇺 Russia - Poland"
+    type: vless
+    server: 189.74.116.77
+    port: 443
+    uuid: 7dc04a39-b907-43bd-b227-9c7de6a36407
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: vistulacdn.top
+    flow: xtls-rprx-vision
     client-fingerprint: edge
-    ws-opts:
-      path: "%2Fassets%2Frelay%2Fde81"
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
 
-  - name: "🇷🇺 Russia - Ne Rlands Beeline"
+  - name: "🇷🇺 Russia - Poland #2"
     type: vless
-    server: 66.90.90.163
+    server: 189.74.116.77
     port: 443
-    uuid: 3653e8b0-a06e-427a-9af6-0189c09fcd45
-    network: xhttp
+    uuid: 8c5dd536-dd90-40df-9d21-7011a2d5f041
+    network: tcp
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: 3653e8b0.ferrin.uk
+    servername: vistulacdn.top
+    flow: xtls-rprx-vision
     client-fingerprint: android
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
 
-  - name: "🇷🇺 Russia - Ne Rlands Beeline #2"
+  - name: "🇷🇺 Russia - Poland #3"
     type: vless
-    server: 66.90.90.163
+    server: 168.113.139.107
     port: 443
-    uuid: a87f2984-4339-4838-b698-366142127409
-    network: xhttp
+    uuid: df2c6eba-a7d3-4c4c-8b35-468fdb82a64d
+    network: grpc
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: a87f2984.ferrin.uk
-    client-fingerprint: android
+    servername: fenjournal.novacelestia.live
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: "glush.pl.wifi.v1"
 
   - name: "🇷🇺 Russia - Ne Rlands"
     type: vless
-    server: 87.242.94.131
+    server: r8.pythonmakemigreat.wiki
     port: 443
-    uuid: b086cb32-d1f7-4d86-a03e-a2ce1f7d2da5
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    network: xhttp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: cdn.study.golangwikito.cfd
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: ""
+
+  - name: "🇷🇺 Russia - Ne Rlands #2"
+    type: vless
+    server: 189.74.114.124
+    port: 443
+    uuid: 7dc04a39-b907-43bd-b227-9c7de6a36407
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: portal.noordeno.space
+    client-fingerprint: chrome
+    grpc-opts:
+      grpc-service-name: "3e99d50d5740985d"
+
+  - name: "🇷🇺 Russia - Ne Rlands #3"
+    type: vless
+    server: 186.246.48.85
+    port: 443
+    uuid: ac079f15-3f2b-4deb-97cd-08b3c91a9e0d
     network: ws
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: www.teplomontag.xyz
-    client-fingerprint: firefox
+    servername: r29-ws.eurocast.work
+    client-fingerprint: android
     ws-opts:
-      path: "%2Fcart%2Fsync%2Fk3IdEOGnQERR"
+      path: "%2Fassets%2Fchunk%2Fpve29Qk3vM7sN4LT9"
+      headers:
+        Host: "r29-ws.eurocast.work"
+
+  - name: "🇷🇺 Russia - Ne Rlands #4"
+    type: vless
+    server: 80.93.187.21
+    port: 443
+    uuid: e8cb4eed-d16a-45b4-98a2-f93c9b1185be
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: ru211cdn.videofinder.link
+    flow: xtls-rprx-vision
+    client-fingerprint: android
+    reality-opts:
+      public-key: "gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0"
+      short-id: "7ff3898f"
+
+  - name: "🇷🇺 Russia - United States"
+    type: vless
+    server: 185.229.9.238
+    port: 49002
+    uuid: aae9008c-fb9d-4c1a-8985-5137858c3a83
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: delpress.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "oHBzT8ArPYhF9V_WzHuXMQZsrSeNy1rTfmZLqPgELzw"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "delivery.v1.Stream"
 
   - name: "🇷🇺 Russia - 1"
     type: vless
@@ -154,11 +324,13 @@ proxies:
     skip-cert-verify: true
     tls: true
     servername: smallyak.com
-    client-fingerprint: android
+    client-fingerprint: chrome
     ws-opts:
       path: "%2Fapi%2Fv2%2Fevents"
+      headers:
+        Host: "smallyak.com"
 
-  - name: "🇨🇦 Canada - Canada 12"
+  - name: "🇨🇦 Canada - Canada 16"
     type: vless
     server: 209.200.246.148
     port: 443
@@ -174,7 +346,7 @@ proxies:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
 
-  - name: "🇨🇭 Switzerland - Switzerland 16"
+  - name: "🇨🇭 Switzerland - Switzerland 20"
     type: vless
     server: 45.90.59.15
     port: 443
@@ -190,7 +362,7 @@ proxies:
       public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
       short-id: "19253fae84102271"
 
-  - name: "🇷🇺 Russia - Germany 18"
+  - name: "🇷🇺 Russia - Germany 22"
     type: vless
     server: 31.177.111.156
     port: 443
@@ -206,19 +378,7 @@ proxies:
       headers:
         Host: "31.177.111.156"
 
-  - name: "🇷🇺 Russia - Germany 23"
-    type: vless
-    server: 178.176.128.203
-    port: 443
-    uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-    network: xhttp
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: chapterroom.distantmoonlight.site
-    client-fingerprint: firefox
-
-  - name: "🇪🇸 Spain - Spain 28"
+  - name: "🇪🇸 Spain - Spain 29"
     type: vless
     server: 46.28.71.247
     port: 443
@@ -233,19 +393,6 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
-
-  - name: "🇷🇺 Russia - Finland 31"
-    type: vless
-    server: 5.178.85.33
-    port: 443
-    uuid: 17213fe7-767f-40ad-8012-71721994ecd3
-    network: raw
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: vk.mensnewspaper.ru
-    flow: xtls-rprx-vision
-    client-fingerprint: ios
 
   - name: "🇫🇷 France - France 32"
     type: vless
@@ -263,7 +410,20 @@ proxies:
       public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
       short-id: "a44ff7d2e80213c2"
 
-  - name: "🇬🇷 Greece - Greece 35"
+  - name: "🇷🇺 Russia - United Kingdom 35"
+    type: vless
+    server: 5.178.85.33
+    port: 443
+    uuid: 17213fe7-767f-40ad-8012-71721994ecd3
+    network: raw
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: vk.mensnewspaper.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: ios
+
+  - name: "🇬🇷 Greece - Greece 36"
     type: vless
     server: 85.90.197.220
     port: 443
@@ -279,7 +439,7 @@ proxies:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
 
-  - name: "🇮🇹 Italy - Italy 37"
+  - name: "🇮🇹 Italy - Italy 38"
     type: vless
     server: 82.118.16.187
     port: 443
@@ -295,7 +455,7 @@ proxies:
       public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
       short-id: "cd6065902eea7a02"
 
-  - name: "🇳🇱 Netherlands - Ne Rlands 41"
+  - name: "🇳🇱 Netherlands - Ne Rlands 42"
     type: vless
     server: 51.158.206.34
     port: 23576
@@ -311,7 +471,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇳🇱 Netherlands - Ne Rlands 42"
+  - name: "🇳🇱 Netherlands - Ne Rlands 43"
     type: vless
     server: 51.158.206.26
     port: 23576
@@ -327,23 +487,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇷🇺 Russia - Ne Rlands 47"
-    type: vless
-    server: 188.225.84.213
-    port: 443
-    uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-    network: raw
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: dzen.ru
-    flow: xtls-rprx-vision
-    client-fingerprint: safari
-    reality-opts:
-      public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
-      short-id: "4e61dc657dc27e0a"
-
-  - name: "🇵🇱 Poland - Poland 51"
+  - name: "🇵🇱 Poland - Poland 48"
     type: vless
     server: 82.118.22.161
     port: 443
@@ -359,7 +503,7 @@ proxies:
       public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
       short-id: "fa3ea655619a3e78"
 
-  - name: "🇵🇱 Poland - Poland 55"
+  - name: "🇵🇱 Poland - Poland 52"
     type: vless
     server: 150.251.113.34
     port: 443
@@ -375,7 +519,7 @@ proxies:
       public-key: "8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8"
       short-id: "150a627d15154cf2"
 
-  - name: "🇷🇺 Russia - Poland 56"
+  - name: "🇷🇺 Russia - Poland 53"
     type: vless
     server: 45.9.24.170
     port: 443
@@ -391,7 +535,7 @@ proxies:
       headers:
         Host: "45.9.24.170"
 
-  - name: "🇺🇸 United States - United States 61"
+  - name: "🇺🇸 United States - United States 58"
     type: vless
     server: 47.253.226.114
     port: 443
@@ -407,7 +551,7 @@ proxies:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
       short-id: ""
 
-  - name: "🇺🇸 United States - United States 65"
+  - name: "🇺🇸 United States - United States 62"
     type: vless
     server: 15.204.97.219
     port: 23576
@@ -423,7 +567,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇺🇸 United States - United States 66"
+  - name: "🇺🇸 United States - United States 63"
     type: vless
     server: 47.251.108.158
     port: 443
@@ -439,7 +583,7 @@ proxies:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
 
-  - name: "🇺🇸 United States - United States 71"
+  - name: "🇺🇸 United States - United States 68"
     type: vless
     server: 195.211.98.43
     port: 443
@@ -459,26 +603,26 @@ proxy-groups:
   - name: 🚀 Auto
     type: url-test
     proxies:
-      - "🇷🇺 Russia - .𖥔 ."
-      - "🇷🇺 Russia - .𖥔 . #2"
       - "🇷🇺 Russia - Bulgaria"
       - "🇷🇺 Russia - Bulgaria #2"
+      - "🇷🇺 Russia - Czechia"
+      - "🇷🇺 Russia - Czechia #2"
       - "🇷🇺 Russia - Germany"
       - "🇷🇺 Russia - Germany #2"
-      - "🇷🇺 Russia - Ne Rlands Beeline"
-      - "🇷🇺 Russia - Ne Rlands Beeline #2"
+      - "🇷🇺 Russia - Germany #3"
+      - "🇷🇺 Russia - Germany #4"
+      - "🇷🇺 Russia - Germany #5"
+      - "🇷🇺 Russia - Ireland"
+      - "🇷🇺 Russia - Norway"
+      - "🇷🇺 Russia - Poland"
+      - "🇷🇺 Russia - Poland #2"
+      - "🇷🇺 Russia - Poland #3"
       - "🇷🇺 Russia - Ne Rlands"
+      - "🇷🇺 Russia - Ne Rlands #2"
+      - "🇷🇺 Russia - Ne Rlands #3"
+      - "🇷🇺 Russia - Ne Rlands #4"
+      - "🇷🇺 Russia - United States"
       - "🇷🇺 Russia - 1"
-      - "🇨🇦 Canada - Canada 12"
-      - "🇨🇭 Switzerland - Switzerland 16"
-      - "🇷🇺 Russia - Germany 18"
-      - "🇷🇺 Russia - Germany 23"
-      - "🇪🇸 Spain - Spain 28"
-      - "🇷🇺 Russia - Finland 31"
-      - "🇫🇷 France - France 32"
-      - "🇬🇷 Greece - Greece 35"
-      - "🇮🇹 Italy - Italy 37"
-      - "🇳🇱 Netherlands - Ne Rlands 41"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
@@ -486,74 +630,90 @@ proxy-groups:
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - .𖥔 ."
-      - "🇷🇺 Russia - .𖥔 . #2"
       - "🇷🇺 Russia - Bulgaria"
       - "🇷🇺 Russia - Bulgaria #2"
+      - "🇷🇺 Russia - Czechia"
+      - "🇷🇺 Russia - Czechia #2"
       - "🇷🇺 Russia - Germany"
       - "🇷🇺 Russia - Germany #2"
-      - "🇷🇺 Russia - Ne Rlands Beeline"
-      - "🇷🇺 Russia - Ne Rlands Beeline #2"
+      - "🇷🇺 Russia - Germany #3"
+      - "🇷🇺 Russia - Germany #4"
+      - "🇷🇺 Russia - Germany #5"
+      - "🇷🇺 Russia - Ireland"
+      - "🇷🇺 Russia - Norway"
+      - "🇷🇺 Russia - Poland"
+      - "🇷🇺 Russia - Poland #2"
+      - "🇷🇺 Russia - Poland #3"
       - "🇷🇺 Russia - Ne Rlands"
+      - "🇷🇺 Russia - Ne Rlands #2"
+      - "🇷🇺 Russia - Ne Rlands #3"
+      - "🇷🇺 Russia - Ne Rlands #4"
+      - "🇷🇺 Russia - United States"
       - "🇷🇺 Russia - 1"
-      - "🇨🇦 Canada - Canada 12"
-      - "🇨🇭 Switzerland - Switzerland 16"
-      - "🇷🇺 Russia - Germany 18"
-      - "🇷🇺 Russia - Germany 23"
-      - "🇪🇸 Spain - Spain 28"
-      - "🇷🇺 Russia - Finland 31"
+      - "🇨🇦 Canada - Canada 16"
+      - "🇨🇭 Switzerland - Switzerland 20"
+      - "🇷🇺 Russia - Germany 22"
+      - "🇪🇸 Spain - Spain 29"
       - "🇫🇷 France - France 32"
-      - "🇬🇷 Greece - Greece 35"
-      - "🇮🇹 Italy - Italy 37"
-      - "🇳🇱 Netherlands - Ne Rlands 41"
+      - "🇷🇺 Russia - United Kingdom 35"
+      - "🇬🇷 Greece - Greece 36"
+      - "🇮🇹 Italy - Italy 38"
       - "🇳🇱 Netherlands - Ne Rlands 42"
-      - "🇷🇺 Russia - Ne Rlands 47"
-      - "🇵🇱 Poland - Poland 51"
-      - "🇵🇱 Poland - Poland 55"
-      - "🇷🇺 Russia - Poland 56"
-      - "🇺🇸 United States - United States 61"
-      - "🇺🇸 United States - United States 65"
-      - "🇺🇸 United States - United States 66"
-      - "🇺🇸 United States - United States 71"
+      - "🇳🇱 Netherlands - Ne Rlands 43"
+      - "🇵🇱 Poland - Poland 48"
+      - "🇵🇱 Poland - Poland 52"
+      - "🇷🇺 Russia - Poland 53"
+      - "🇺🇸 United States - United States 58"
+      - "🇺🇸 United States - United States 62"
+      - "🇺🇸 United States - United States 63"
+      - "🇺🇸 United States - United States 68"
 
   - name: 🔒 Reality
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - .𖥔 . #2"
-      - "🇨🇦 Canada - Canada 12"
-      - "🇨🇭 Switzerland - Switzerland 16"
-      - "🇪🇸 Spain - Spain 28"
+      - "🇷🇺 Russia - Germany #2"
+      - "🇷🇺 Russia - Germany #3"
+      - "🇷🇺 Russia - Germany #4"
+      - "🇷🇺 Russia - Germany #5"
+      - "🇷🇺 Russia - Ireland"
+      - "🇷🇺 Russia - Norway"
+      - "🇷🇺 Russia - Poland"
+      - "🇷🇺 Russia - Poland #2"
+      - "🇷🇺 Russia - Ne Rlands"
+      - "🇷🇺 Russia - Ne Rlands #4"
+      - "🇷🇺 Russia - United States"
+      - "🇨🇦 Canada - Canada 16"
+      - "🇨🇭 Switzerland - Switzerland 20"
+      - "🇪🇸 Spain - Spain 29"
       - "🇫🇷 France - France 32"
-      - "🇬🇷 Greece - Greece 35"
-      - "🇮🇹 Italy - Italy 37"
-      - "🇳🇱 Netherlands - Ne Rlands 41"
+      - "🇬🇷 Greece - Greece 36"
+      - "🇮🇹 Italy - Italy 38"
       - "🇳🇱 Netherlands - Ne Rlands 42"
-      - "🇷🇺 Russia - Ne Rlands 47"
-      - "🇵🇱 Poland - Poland 51"
-      - "🇵🇱 Poland - Poland 55"
-      - "🇺🇸 United States - United States 61"
-      - "🇺🇸 United States - United States 65"
-      - "🇺🇸 United States - United States 66"
-      - "🇺🇸 United States - United States 71"
+      - "🇳🇱 Netherlands - Ne Rlands 43"
+      - "🇵🇱 Poland - Poland 48"
+      - "🇵🇱 Poland - Poland 52"
+      - "🇺🇸 United States - United States 58"
+      - "🇺🇸 United States - United States 62"
+      - "🇺🇸 United States - United States 63"
+      - "🇺🇸 United States - United States 68"
 
   - name: 🔐 TLS
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - .𖥔 ."
       - "🇷🇺 Russia - Bulgaria"
       - "🇷🇺 Russia - Bulgaria #2"
+      - "🇷🇺 Russia - Czechia"
+      - "🇷🇺 Russia - Czechia #2"
       - "🇷🇺 Russia - Germany"
-      - "🇷🇺 Russia - Germany #2"
-      - "🇷🇺 Russia - Ne Rlands Beeline"
-      - "🇷🇺 Russia - Ne Rlands Beeline #2"
-      - "🇷🇺 Russia - Ne Rlands"
+      - "🇷🇺 Russia - Poland #3"
+      - "🇷🇺 Russia - Ne Rlands #2"
+      - "🇷🇺 Russia - Ne Rlands #3"
       - "🇷🇺 Russia - 1"
-      - "🇷🇺 Russia - Germany 18"
-      - "🇷🇺 Russia - Germany 23"
-      - "🇷🇺 Russia - Finland 31"
-      - "🇷🇺 Russia - Poland 56"
+      - "🇷🇺 Russia - Germany 22"
+      - "🇷🇺 Russia - United Kingdom 35"
+      - "🇷🇺 Russia - Poland 53"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
