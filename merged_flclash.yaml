@@ -1,6 +1,6 @@
 # FLClashX Subscription
-# Updated: 2026-12-26 16:06:13
-# Servers: 6 (Reality: 5, TLS: 1)
+# Updated: 2026-12-26 20:40:58
+# Servers: 8 (Reality: 7, TLS: 1)
 
 mixed-port: 7890
 port: 7890
@@ -23,23 +23,39 @@ dns:
     - https://dns.cloudflare.com/dns-query
 
 proxies:
-  - name: "🇷🇺 Russia - .𖥔 ."
+  - name: "🇷🇺 Russia - France"
     type: vless
-    server: 185.147.26.219
-    port: 8443
-    uuid: 9e3b70c9-7966-56dc-bbd7-4533732668ca
-    network: xhttp
+    server: loirepoint.top
+    port: 443
+    uuid: 170d0174-8791-417e-b823-51509f8713d6
+    network: tcp
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: sso.illusion-id.ru
+    servername: seinepacket.top
+    flow: xtls-rprx-vision
+    client-fingerprint: android
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+
+  - name: "🇷🇺 Russia - Kazakhstan"
+    type: vless
+    server: 161.104.106.226
+    port: 443
+    uuid: 8c5fb9ca-8089-4f8a-b932-1917b02488f5
+    network: raw
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: office.zhaopn.xyz
     flow: xtls-rprx-vision
     client-fingerprint: chrome
     reality-opts:
-      public-key: "L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M"
-      short-id: "b10536b04c51294d"
+      public-key: "KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A"
+      short-id: "c8007283f78bbe89"
 
-  - name: "🇷🇺 Russia - United Kingdom 1"
+  - name: "🇷🇺 Russia - Finland 1"
     type: vless
     server: 5.178.85.33
     port: 443
@@ -86,6 +102,22 @@ proxies:
 
   - name: "🇺🇸 United States - United States 8"
     type: vless
+    server: 47.253.226.114
+    port: 443
+    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+    network: raw
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+      short-id: ""
+
+  - name: "🇺🇸 United States - United States 12"
+    type: vless
     server: 15.204.97.219
     port: 23576
     uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
@@ -100,7 +132,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇺🇸 United States - United States 9"
+  - name: "🇺🇸 United States - United States 13"
     type: vless
     server: 47.251.108.158
     port: 443
@@ -120,12 +152,14 @@ proxy-groups:
   - name: 🚀 Auto
     type: url-test
     proxies:
-      - "🇷🇺 Russia - .𖥔 ."
-      - "🇷🇺 Russia - United Kingdom 1"
+      - "🇷🇺 Russia - France"
+      - "🇷🇺 Russia - Kazakhstan"
+      - "🇷🇺 Russia - Finland 1"
       - "🇳🇱 Netherlands - Ne Rlands 2"
       - "🇳🇱 Netherlands - Ne Rlands 3"
       - "🇺🇸 United States - United States 8"
-      - "🇺🇸 United States - United States 9"
+      - "🇺🇸 United States - United States 12"
+      - "🇺🇸 United States - United States 13"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
@@ -133,28 +167,32 @@ proxy-groups:
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - .𖥔 ."
-      - "🇷🇺 Russia - United Kingdom 1"
+      - "🇷🇺 Russia - France"
+      - "🇷🇺 Russia - Kazakhstan"
+      - "🇷🇺 Russia - Finland 1"
       - "🇳🇱 Netherlands - Ne Rlands 2"
       - "🇳🇱 Netherlands - Ne Rlands 3"
       - "🇺🇸 United States - United States 8"
-      - "🇺🇸 United States - United States 9"
+      - "🇺🇸 United States - United States 12"
+      - "🇺🇸 United States - United States 13"
 
   - name: 🔒 Reality
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - .𖥔 ."
+      - "🇷🇺 Russia - France"
+      - "🇷🇺 Russia - Kazakhstan"
       - "🇳🇱 Netherlands - Ne Rlands 2"
       - "🇳🇱 Netherlands - Ne Rlands 3"
       - "🇺🇸 United States - United States 8"
-      - "🇺🇸 United States - United States 9"
+      - "🇺🇸 United States - United States 12"
+      - "🇺🇸 United States - United States 13"
 
   - name: 🔐 TLS
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - United Kingdom 1"
+      - "🇷🇺 Russia - Finland 1"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
