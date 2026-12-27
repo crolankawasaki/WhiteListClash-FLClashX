@@ -1,6 +1,6 @@
 # FLClashX Subscription
-# Updated: 2026-12-27 00:26:32
-# Servers: 9 (Reality: 7, TLS: 2)
+# Updated: 2026-12-27 06:55:49
+# Servers: 18 (Reality: 17, TLS: 1)
 
 mixed-port: 7890
 port: 7890
@@ -23,21 +23,71 @@ dns:
     - https://dns.cloudflare.com/dns-query
 
 proxies:
-  - name: "🇷🇺 Russia - Kazakhstan"
+  - name: "🇷🇺 Russia - Finland"
     type: vless
-    server: 161.104.106.226
+    server: 176.108.252.122
     port: 443
-    uuid: 8c5fb9ca-8089-4f8a-b932-1917b02488f5
-    network: raw
+    uuid: b74fc3a6-9e0d-498d-8dec-410f9490af6b
+    network: tcp
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: office.zhaopn.xyz
+    servername: storage.zhaopn.xyz
     flow: xtls-rprx-vision
     client-fingerprint: chrome
     reality-opts:
-      public-key: "KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A"
-      short-id: "c8007283f78bbe89"
+      public-key: "tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI"
+      short-id: "8a575f3dcc41f518"
+
+  - name: "🇷🇺 Russia - Finland #2"
+    type: vless
+    server: 176.108.252.122
+    port: 443
+    uuid: e35361e0-5b75-44f3-8cfa-161b6a9c1cd2
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: storage.zhaopn.xyz
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI"
+      short-id: "8a575f3dcc41f518"
+
+  - name: "🇷🇺 Russia - Finland #3"
+    type: vless
+    server: 176.109.111.238
+    port: 443
+    uuid: 7eeb17bf-e4fa-4fcc-a40b-3139a6d96103
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: storage.zhaopn.xyz
+    flow: xtls-rprx-vision
+    client-fingerprint: edge
+    reality-opts:
+      public-key: "tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI"
+      short-id: "8a575f3dcc41f518"
+
+  - name: "🇷🇺 Russia - France"
+    type: vless
+    server: 82.146.46.139
+    port: 2096
+    uuid: c248ffc3-783d-4fff-a5de-d151dc544e1f
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: id.vk.com
+    flow: xtls-rprx-vision
+    client-fingerprint: edge
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
 
   - name: "🇷🇺 Russia - Norway"
     type: vless
@@ -50,28 +100,151 @@ proxies:
     tls: true
     servername: dl.google.com
     flow: xtls-rprx-vision
-    client-fingerprint: edge
+    client-fingerprint: ios
     reality-opts:
       public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
       short-id: "aabb"
     grpc-opts:
       grpc-service-name: "grpc-tunnel"
 
-  - name: "🇷🇺 Russia - Sweden"
+  - name: "🇷🇺 Russia - Poland"
     type: vless
-    server: 141.98.189.36
-    port: 443
-    uuid: 9f47b9cf-6704-4545-9375-1333f66bbce8
+    server: 82.202.169.198
+    port: 2096
+    uuid: c248ffc3-783d-4fff-a5de-d151dc544e1f
     network: grpc
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: tr-grpc.offmode.tech
-    client-fingerprint: chrome
+    servername: id.vk.com
+    flow: xtls-rprx-vision
+    client-fingerprint: ios
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
     grpc-opts:
-      grpc-service-name: "tr-grpc"
+      grpc-service-name: "vless-grpc-reality"
 
-  - name: "🇳🇱 Netherlands - Ne Rlands 1"
+  - name: "🇷🇺 Russia - United States"
+    type: vless
+    server: 37.139.41.0
+    port: 443
+    uuid: 80f2c605-cc9a-4abc-8b4d-1399ebf6478e
+    network: tcp
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: netherlands.daugava-analytics.com
+    flow: xtls-rprx-vision
+    client-fingerprint: edge
+    reality-opts:
+      public-key: "qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8"
+      short-id: "e19a2a11411fb1fa"
+
+  - name: "🇷🇺 Russia - United States #2"
+    type: vless
+    server: 153.76.169.133
+    port: 2096
+    uuid: c248ffc3-783d-4fff-a5de-d151dc544e1f
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: id.vk.com
+    flow: xtls-rprx-vision
+    client-fingerprint: edge
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+
+  - name: "🇷🇺 Russia - Anycast-Ip"
+    type: vless
+    server: 141.133.181.141
+    port: 2096
+    uuid: c248ffc3-783d-4fff-a5de-d151dc544e1f
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: id.vk.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+
+  - name: "🇷🇺 Russia - Anycast-Ip #2"
+    type: vless
+    server: 155.212.166.235
+    port: 2096
+    uuid: c248ffc3-783d-4fff-a5de-d151dc544e1f
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: id.vk.com
+    flow: xtls-rprx-vision
+    client-fingerprint: android
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+
+  - name: "🇷🇺 Russia - Anycast-Ip Cdn"
+    type: vless
+    server: 46.243.233.231
+    port: 2096
+    uuid: c248ffc3-783d-4fff-a5de-d151dc544e1f
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: id.vk.com
+    flow: xtls-rprx-vision
+    client-fingerprint: safari
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+
+  - name: "🇷🇺 Russia - United Kingdom 5"
+    type: vless
+    server: 5.178.85.33
+    port: 443
+    uuid: 17213fe7-767f-40ad-8012-71721994ecd3
+    network: raw
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: vk.mensnewspaper.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: ios
+
+  - name: "🇷🇺 Russia - United Kingdom 6"
+    type: vless
+    server: 82.202.176.138
+    port: 443
+    uuid: 70846b91-caf2-4372-ac6b-f767879dd3a9
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: api-01.maxcdn.cx
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw"
+      short-id: "70c20a2f5a7d542e"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+
+  - name: "🇳🇱 Netherlands - Ne Rlands 7"
     type: vless
     server: 51.158.206.34
     port: 23576
@@ -87,7 +260,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇳🇱 Netherlands - Ne Rlands 2"
+  - name: "🇳🇱 Netherlands - Ne Rlands 8"
     type: vless
     server: 51.158.206.26
     port: 23576
@@ -103,20 +276,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇷🇺 Russia - Ne Rlands 7"
-    type: vless
-    server: 5.178.85.33
-    port: 443
-    uuid: 17213fe7-767f-40ad-8012-71721994ecd3
-    network: raw
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: vk.mensnewspaper.ru
-    flow: xtls-rprx-vision
-    client-fingerprint: ios
-
-  - name: "🇺🇸 United States - United States 8"
+  - name: "🇺🇸 United States - United States 13"
     type: vless
     server: 47.253.226.114
     port: 443
@@ -132,7 +292,7 @@ proxies:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
       short-id: ""
 
-  - name: "🇺🇸 United States - United States 12"
+  - name: "🇺🇸 United States - United States 17"
     type: vless
     server: 15.204.97.219
     port: 23576
@@ -148,7 +308,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇺🇸 United States - United States 13"
+  - name: "🇺🇸 United States - United States 18"
     type: vless
     server: 47.251.108.158
     port: 443
@@ -168,15 +328,24 @@ proxy-groups:
   - name: 🚀 Auto
     type: url-test
     proxies:
-      - "🇷🇺 Russia - Kazakhstan"
+      - "🇷🇺 Russia - Finland"
+      - "🇷🇺 Russia - Finland #2"
+      - "🇷🇺 Russia - Finland #3"
+      - "🇷🇺 Russia - France"
       - "🇷🇺 Russia - Norway"
-      - "🇷🇺 Russia - Sweden"
-      - "🇳🇱 Netherlands - Ne Rlands 1"
-      - "🇳🇱 Netherlands - Ne Rlands 2"
-      - "🇷🇺 Russia - Ne Rlands 7"
-      - "🇺🇸 United States - United States 8"
-      - "🇺🇸 United States - United States 12"
+      - "🇷🇺 Russia - Poland"
+      - "🇷🇺 Russia - United States"
+      - "🇷🇺 Russia - United States #2"
+      - "🇷🇺 Russia - Anycast-Ip"
+      - "🇷🇺 Russia - Anycast-Ip #2"
+      - "🇷🇺 Russia - Anycast-Ip Cdn"
+      - "🇷🇺 Russia - United Kingdom 5"
+      - "🇷🇺 Russia - United Kingdom 6"
+      - "🇳🇱 Netherlands - Ne Rlands 7"
+      - "🇳🇱 Netherlands - Ne Rlands 8"
       - "🇺🇸 United States - United States 13"
+      - "🇺🇸 United States - United States 17"
+      - "🇺🇸 United States - United States 18"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
@@ -184,34 +353,52 @@ proxy-groups:
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - Kazakhstan"
+      - "🇷🇺 Russia - Finland"
+      - "🇷🇺 Russia - Finland #2"
+      - "🇷🇺 Russia - Finland #3"
+      - "🇷🇺 Russia - France"
       - "🇷🇺 Russia - Norway"
-      - "🇷🇺 Russia - Sweden"
-      - "🇳🇱 Netherlands - Ne Rlands 1"
-      - "🇳🇱 Netherlands - Ne Rlands 2"
-      - "🇷🇺 Russia - Ne Rlands 7"
-      - "🇺🇸 United States - United States 8"
-      - "🇺🇸 United States - United States 12"
+      - "🇷🇺 Russia - Poland"
+      - "🇷🇺 Russia - United States"
+      - "🇷🇺 Russia - United States #2"
+      - "🇷🇺 Russia - Anycast-Ip"
+      - "🇷🇺 Russia - Anycast-Ip #2"
+      - "🇷🇺 Russia - Anycast-Ip Cdn"
+      - "🇷🇺 Russia - United Kingdom 5"
+      - "🇷🇺 Russia - United Kingdom 6"
+      - "🇳🇱 Netherlands - Ne Rlands 7"
+      - "🇳🇱 Netherlands - Ne Rlands 8"
       - "🇺🇸 United States - United States 13"
+      - "🇺🇸 United States - United States 17"
+      - "🇺🇸 United States - United States 18"
 
   - name: 🔒 Reality
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - Kazakhstan"
+      - "🇷🇺 Russia - Finland"
+      - "🇷🇺 Russia - Finland #2"
+      - "🇷🇺 Russia - Finland #3"
+      - "🇷🇺 Russia - France"
       - "🇷🇺 Russia - Norway"
-      - "🇳🇱 Netherlands - Ne Rlands 1"
-      - "🇳🇱 Netherlands - Ne Rlands 2"
-      - "🇺🇸 United States - United States 8"
-      - "🇺🇸 United States - United States 12"
+      - "🇷🇺 Russia - Poland"
+      - "🇷🇺 Russia - United States"
+      - "🇷🇺 Russia - United States #2"
+      - "🇷🇺 Russia - Anycast-Ip"
+      - "🇷🇺 Russia - Anycast-Ip #2"
+      - "🇷🇺 Russia - Anycast-Ip Cdn"
+      - "🇷🇺 Russia - United Kingdom 6"
+      - "🇳🇱 Netherlands - Ne Rlands 7"
+      - "🇳🇱 Netherlands - Ne Rlands 8"
       - "🇺🇸 United States - United States 13"
+      - "🇺🇸 United States - United States 17"
+      - "🇺🇸 United States - United States 18"
 
   - name: 🔐 TLS
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - Sweden"
-      - "🇷🇺 Russia - Ne Rlands 7"
+      - "🇷🇺 Russia - United Kingdom 5"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
