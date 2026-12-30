@@ -1,6 +1,6 @@
 # FLClashX Subscription
-# Updated: 2026-12-30 11:38:52
-# Servers: 12 (Reality: 8, TLS: 4)
+# Updated: 2026-12-30 19:13:55
+# Servers: 10 (Reality: 8, TLS: 2)
 
 mixed-port: 7890
 port: 7890
@@ -23,50 +23,39 @@ dns:
     - https://dns.cloudflare.com/dns-query
 
 proxies:
-  - name: "🇷🇺 Russia - Italy"
+  - name: "🇷🇺 Russia - Norway"
     type: vless
-    server: 104.171.133.240
-    port: 443
-    uuid: 1c14050b-97f4-405d-84d5-30cac6adafa3
+    server: 176.108.243.97
+    port: 9881
+    uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+    network: grpc
+    udp: true
+    skip-cert-verify: true
+    tls: true
+    servername: dl.google.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0"
+      short-id: "aabb"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+
+  - name: "🇷🇺 Russia - Anycast-Ip"
+    type: vless
+    server: anycast-download.msemse.ru
+    port: 9443
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
     network: tcp
     udp: true
     skip-cert-verify: true
     tls: true
-    servername: altast.ru
+    servername: anycast-download.msemse.ru
     flow: xtls-rprx-vision
     client-fingerprint: android
     reality-opts:
-      public-key: "oH8c9it_hgU6S8MVI1iRxYL9YftK0XnKzhBL-xO86Qw"
-      short-id: "72801c538d1d8d"
-
-  - name: "🇷🇺 Russia - Ne Rlands"
-    type: vless
-    server: 89.223.6.151
-    port: 8443
-    uuid: 2fda6823-0858-41ea-8e0f-379ba64c81a5
-    network: ws
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: bellachao.nolags.pw
-    client-fingerprint: android
-    ws-opts:
-      path: "%2Fnolags"
-      headers:
-        Host: "bellachao.nolags.pw"
-
-  - name: "🇳🇱 Netherlands - Ne Rlands"
-    type: vless
-    server: gol.vmagnum.win
-    port: 8443
-    uuid: 7bfb92ce-640a-409b-b635-ac3ba2b33126
-    network: raw
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: api-v2.wezen.stream
-    flow: xtls-rprx-vision
-    client-fingerprint: android
+      public-key: "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY"
+      short-id: "089727d3"
 
   - name: "🇷🇺 Russia - Estonia 1"
     type: vless
@@ -84,23 +73,7 @@ proxies:
       headers:
         Host: "31.177.111.141"
 
-  - name: "🇷🇺 Russia - Spain 7"
-    type: vless
-    server: 46.243.233.48
-    port: 443
-    uuid: 180cd345-0b25-4fb4-9d51-a7b9f65a9b03
-    network: raw
-    udp: true
-    skip-cert-verify: true
-    tls: true
-    servername: sq8.vingrod.com
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: "4Wb2F1Ac28Vk5rr_iwh9rH8PNgpQKBvObwK32OMPnEA"
-      short-id: ""
-
-  - name: "🇷🇺 Russia - Finland 8"
+  - name: "🇷🇺 Russia - Finland 5"
     type: vless
     server: 5.178.85.33
     port: 443
@@ -113,7 +86,7 @@ proxies:
     flow: xtls-rprx-vision
     client-fingerprint: ios
 
-  - name: "🇷🇺 Russia - France 9"
+  - name: "🇷🇺 Russia - France 6"
     type: vless
     server: 82.202.177.155
     port: 443
@@ -131,7 +104,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "google.storage.v2.Storage"
 
-  - name: "🇳🇱 Netherlands - Ne Rlands 10"
+  - name: "🇳🇱 Netherlands - Ne Rlands 7"
     type: vless
     server: 51.158.206.34
     port: 23576
@@ -147,7 +120,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇳🇱 Netherlands - Ne Rlands 11"
+  - name: "🇳🇱 Netherlands - Ne Rlands 8"
     type: vless
     server: 51.158.206.26
     port: 23576
@@ -163,7 +136,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇺🇸 United States - United States 16"
+  - name: "🇺🇸 United States - United States 13"
     type: vless
     server: 47.253.226.114
     port: 443
@@ -179,7 +152,7 @@ proxies:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
       short-id: ""
 
-  - name: "🇺🇸 United States - United States 20"
+  - name: "🇺🇸 United States - United States 17"
     type: vless
     server: 15.204.97.219
     port: 23576
@@ -195,7 +168,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
 
-  - name: "🇺🇸 United States - United States 21"
+  - name: "🇺🇸 United States - United States 18"
     type: vless
     server: 47.251.108.158
     port: 443
@@ -215,18 +188,16 @@ proxy-groups:
   - name: 🚀 Auto
     type: url-test
     proxies:
-      - "🇷🇺 Russia - Italy"
-      - "🇷🇺 Russia - Ne Rlands"
-      - "🇳🇱 Netherlands - Ne Rlands"
+      - "🇷🇺 Russia - Norway"
+      - "🇷🇺 Russia - Anycast-Ip"
       - "🇷🇺 Russia - Estonia 1"
-      - "🇷🇺 Russia - Spain 7"
-      - "🇷🇺 Russia - Finland 8"
-      - "🇷🇺 Russia - France 9"
-      - "🇳🇱 Netherlands - Ne Rlands 10"
-      - "🇳🇱 Netherlands - Ne Rlands 11"
-      - "🇺🇸 United States - United States 16"
-      - "🇺🇸 United States - United States 20"
-      - "🇺🇸 United States - United States 21"
+      - "🇷🇺 Russia - Finland 5"
+      - "🇷🇺 Russia - France 6"
+      - "🇳🇱 Netherlands - Ne Rlands 7"
+      - "🇳🇱 Netherlands - Ne Rlands 8"
+      - "🇺🇸 United States - United States 13"
+      - "🇺🇸 United States - United States 17"
+      - "🇺🇸 United States - United States 18"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
@@ -234,40 +205,36 @@ proxy-groups:
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - Italy"
-      - "🇷🇺 Russia - Ne Rlands"
-      - "🇳🇱 Netherlands - Ne Rlands"
+      - "🇷🇺 Russia - Norway"
+      - "🇷🇺 Russia - Anycast-Ip"
       - "🇷🇺 Russia - Estonia 1"
-      - "🇷🇺 Russia - Spain 7"
-      - "🇷🇺 Russia - Finland 8"
-      - "🇷🇺 Russia - France 9"
-      - "🇳🇱 Netherlands - Ne Rlands 10"
-      - "🇳🇱 Netherlands - Ne Rlands 11"
-      - "🇺🇸 United States - United States 16"
-      - "🇺🇸 United States - United States 20"
-      - "🇺🇸 United States - United States 21"
+      - "🇷🇺 Russia - Finland 5"
+      - "🇷🇺 Russia - France 6"
+      - "🇳🇱 Netherlands - Ne Rlands 7"
+      - "🇳🇱 Netherlands - Ne Rlands 8"
+      - "🇺🇸 United States - United States 13"
+      - "🇺🇸 United States - United States 17"
+      - "🇺🇸 United States - United States 18"
 
   - name: 🔒 Reality
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - Italy"
-      - "🇷🇺 Russia - Spain 7"
-      - "🇷🇺 Russia - France 9"
-      - "🇳🇱 Netherlands - Ne Rlands 10"
-      - "🇳🇱 Netherlands - Ne Rlands 11"
-      - "🇺🇸 United States - United States 16"
-      - "🇺🇸 United States - United States 20"
-      - "🇺🇸 United States - United States 21"
+      - "🇷🇺 Russia - Norway"
+      - "🇷🇺 Russia - Anycast-Ip"
+      - "🇷🇺 Russia - France 6"
+      - "🇳🇱 Netherlands - Ne Rlands 7"
+      - "🇳🇱 Netherlands - Ne Rlands 8"
+      - "🇺🇸 United States - United States 13"
+      - "🇺🇸 United States - United States 17"
+      - "🇺🇸 United States - United States 18"
 
   - name: 🔐 TLS
     type: select
     proxies:
       - 🚀 Auto
-      - "🇷🇺 Russia - Ne Rlands"
-      - "🇳🇱 Netherlands - Ne Rlands"
       - "🇷🇺 Russia - Estonia 1"
-      - "🇷🇺 Russia - Finland 8"
+      - "🇷🇺 Russia - Finland 5"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
